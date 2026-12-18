@@ -13,8 +13,6 @@
   ✦ CS student &amp; builder crafting clean interfaces, sturdy backends, and starry side experiments.
 </p>
 
-<!-- Galaxy / Stars GIF (upload galaxy.gif to your repo and set src="./galaxy.gif" if needed) -->
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW9wZ2F4Z3F4Z3F4Z3F4Z3F4Z3F4Z3F4Z3F4Z3F4Z3F4Z3F4/3o7abB06u9bNzA8lu8/giphy.gif" width="560" alt="Bright galaxy and stars animation" />
 
 <br/><br/>
 
